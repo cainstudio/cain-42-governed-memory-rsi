@@ -1,0 +1,3442 @@
+[
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I0",
+  "gen": 0,
+  "seconds": 2.98,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 19,
+   "arm": "I0",
+   "at": "2026-11-29T16:41:57Z",
+   "budget_per_task": 3000,
+   "by_kind": {
+    "curriculum": {
+     "solved": 19,
+     "tasks": 20
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 24807,
+   "evals_per_solved": 1305.632,
+   "false_discoveries": 12,
+   "generation": 0,
+   "library_after": 19,
+   "library_before": 0,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I0/v0",
+   "productivity_per_1000": 0.7659,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 19,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I0",
+  "gen": 1,
+  "seconds": 3.05,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 5,
+   "arm": "I0",
+   "at": "2026-11-29T16:42:00Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 3,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 7042,
+   "evals_per_solved": 1408.4,
+   "false_discoveries": 0,
+   "generation": 1,
+   "library_after": 24,
+   "library_before": 19,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I0/v0",
+   "productivity_per_1000": 0.71,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 5,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I0",
+  "gen": 2,
+  "seconds": 3.18,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 6,
+   "arm": "I0",
+   "at": "2026-11-29T16:42:04Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 3,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 3,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 6321,
+   "evals_per_solved": 1053.5,
+   "false_discoveries": 3,
+   "generation": 2,
+   "library_after": 30,
+   "library_before": 24,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I0/v0",
+   "productivity_per_1000": 0.9492,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 6,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I0",
+  "gen": 3,
+  "seconds": 2.68,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 8,
+   "arm": "I0",
+   "at": "2026-11-29T16:42:06Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 4,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 4,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 5585,
+   "evals_per_solved": 698.125,
+   "false_discoveries": 0,
+   "generation": 3,
+   "library_after": 38,
+   "library_before": 30,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I0/v0",
+   "productivity_per_1000": 1.4324,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 8,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I0",
+  "gen": 4,
+  "seconds": 2.98,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 5,
+   "arm": "I0",
+   "at": "2026-11-29T16:42:09Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 1,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 4,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 6745,
+   "evals_per_solved": 1349.0,
+   "false_discoveries": 3,
+   "generation": 4,
+   "library_after": 43,
+   "library_before": 38,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I0/v0",
+   "productivity_per_1000": 0.7413,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 5,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I0",
+  "gen": 5,
+  "seconds": 3.34,
+  "summary": {
+   "arm": "I0",
+   "batch": "transfer",
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 4,
+     "tasks": 10
+    }
+   },
+   "evals": 3411,
+   "evals_per_solved": 852.75,
+   "false_discoveries": 2,
+   "generation": 5,
+   "library": 43,
+   "pilot_evals": 0,
+   "productivity_per_1000": 1.1727,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 4,
+   "tasks": 10
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I1",
+  "gen": 0,
+  "seconds": 3.22,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 19,
+   "arm": "I1",
+   "at": "2026-11-29T16:42:16Z",
+   "budget_per_task": 3000,
+   "by_kind": {
+    "curriculum": {
+     "solved": 19,
+     "tasks": 20
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 24807,
+   "evals_per_solved": 1305.632,
+   "false_discoveries": 12,
+   "generation": 0,
+   "library_after": 19,
+   "library_before": 0,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I1/v1",
+   "productivity_per_1000": 0.7659,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 19,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I1",
+  "gen": 1,
+  "seconds": 2.74,
+  "summary": {
+   "active_procedure": "pure-rsi/I1/v1",
+   "admitted": 12,
+   "arm": "I1",
+   "at": "2026-11-29T16:42:19Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 10,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4081,
+   "evals_per_solved": 340.083,
+   "false_discoveries": 0,
+   "generation": 1,
+   "library_after": 31,
+   "library_before": 19,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I1/v1",
+   "productivity_per_1000": 2.9405,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 12,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I1",
+  "gen": 2,
+  "seconds": 3.2,
+  "summary": {
+   "active_procedure": "pure-rsi/I1/v1",
+   "admitted": 13,
+   "arm": "I1",
+   "at": "2026-11-29T16:42:22Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 3,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 10,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4720,
+   "evals_per_solved": 363.077,
+   "false_discoveries": 0,
+   "generation": 2,
+   "library_after": 44,
+   "library_before": 31,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I1/v1",
+   "productivity_per_1000": 2.7542,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 13,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I1",
+  "gen": 3,
+  "seconds": 3.28,
+  "summary": {
+   "active_procedure": "pure-rsi/I1/v1",
+   "admitted": 13,
+   "arm": "I1",
+   "at": "2026-11-29T16:42:25Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 3913,
+   "evals_per_solved": 301.0,
+   "false_discoveries": 0,
+   "generation": 3,
+   "library_after": 57,
+   "library_before": 44,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I1/v1",
+   "productivity_per_1000": 3.3223,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 13,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I1",
+  "gen": 4,
+  "seconds": 2.51,
+  "summary": {
+   "active_procedure": "pure-rsi/I1/v1",
+   "admitted": 11,
+   "arm": "I1",
+   "at": "2026-11-29T16:42:28Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4844,
+   "evals_per_solved": 440.364,
+   "false_discoveries": 0,
+   "generation": 4,
+   "library_after": 68,
+   "library_before": 57,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I1/v1",
+   "productivity_per_1000": 2.2709,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I1",
+  "gen": 5,
+  "seconds": 2.5,
+  "summary": {
+   "arm": "I1",
+   "batch": "transfer",
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 2,
+     "tasks": 10
+    }
+   },
+   "evals": 3634,
+   "evals_per_solved": 1817.0,
+   "false_discoveries": 0,
+   "generation": 5,
+   "library": 68,
+   "pilot_evals": 0,
+   "productivity_per_1000": 0.5504,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 2,
+   "tasks": 10
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I2",
+  "gen": 0,
+  "seconds": 3.03,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 19,
+   "arm": "I2",
+   "at": "2026-11-29T16:42:33Z",
+   "budget_per_task": 3000,
+   "by_kind": {
+    "curriculum": {
+     "solved": 19,
+     "tasks": 20
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 24807,
+   "evals_per_solved": 1305.632,
+   "false_discoveries": 12,
+   "generation": 0,
+   "library_after": 19,
+   "library_before": 0,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I2/v2",
+   "productivity_per_1000": 0.7659,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 19,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I2",
+  "gen": 1,
+  "seconds": 2.84,
+  "summary": {
+   "active_procedure": "pure-rsi/I2/v2",
+   "admitted": 13,
+   "arm": "I2",
+   "at": "2026-11-29T16:42:36Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4160,
+   "evals_per_solved": 320.0,
+   "false_discoveries": 0,
+   "generation": 1,
+   "library_after": 32,
+   "library_before": 19,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I2/v2",
+   "productivity_per_1000": 3.125,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 13,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I2",
+  "gen": 2,
+  "seconds": 2.74,
+  "summary": {
+   "active_procedure": "pure-rsi/I2/v2",
+   "admitted": 15,
+   "arm": "I2",
+   "at": "2026-11-29T16:42:39Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 4,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4303,
+   "evals_per_solved": 286.867,
+   "false_discoveries": 0,
+   "generation": 2,
+   "library_after": 47,
+   "library_before": 32,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I2/v2",
+   "productivity_per_1000": 3.4859,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 15,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I2",
+  "gen": 3,
+  "seconds": 2.88,
+  "summary": {
+   "active_procedure": "pure-rsi/I2/v2",
+   "admitted": 13,
+   "arm": "I2",
+   "at": "2026-11-29T16:42:42Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 3905,
+   "evals_per_solved": 300.385,
+   "false_discoveries": 0,
+   "generation": 3,
+   "library_after": 60,
+   "library_before": 47,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I2/v2",
+   "productivity_per_1000": 3.3291,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 13,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I2",
+  "gen": 4,
+  "seconds": 2.72,
+  "summary": {
+   "active_procedure": "pure-rsi/I2/v2",
+   "admitted": 11,
+   "arm": "I2",
+   "at": "2026-11-29T16:42:44Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4620,
+   "evals_per_solved": 420.0,
+   "false_discoveries": 0,
+   "generation": 4,
+   "library_after": 71,
+   "library_before": 60,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I2/v2",
+   "productivity_per_1000": 2.381,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I2",
+  "gen": 5,
+  "seconds": 2.73,
+  "summary": {
+   "arm": "I2",
+   "batch": "transfer",
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 2,
+     "tasks": 10
+    }
+   },
+   "evals": 3479,
+   "evals_per_solved": 1739.5,
+   "false_discoveries": 0,
+   "generation": 5,
+   "library": 71,
+   "pilot_evals": 0,
+   "productivity_per_1000": 0.5749,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 2,
+   "tasks": 10
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I3",
+  "gen": 0,
+  "seconds": 2.89,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 19,
+   "arm": "I3",
+   "at": "2026-11-29T16:42:50Z",
+   "budget_per_task": 3000,
+   "by_kind": {
+    "curriculum": {
+     "solved": 19,
+     "tasks": 20
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 24807,
+   "evals_per_solved": 1305.632,
+   "false_discoveries": 12,
+   "generation": 0,
+   "library_after": 19,
+   "library_before": 0,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I3/v3",
+   "productivity_per_1000": 0.7659,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 19,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I3",
+  "gen": 1,
+  "seconds": 2.77,
+  "summary": {
+   "active_procedure": "pure-rsi/I3/v3",
+   "admitted": 13,
+   "arm": "I3",
+   "at": "2026-11-29T16:42:53Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4160,
+   "evals_per_solved": 320.0,
+   "false_discoveries": 0,
+   "generation": 1,
+   "library_after": 32,
+   "library_before": 19,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I3/v3",
+   "productivity_per_1000": 3.125,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 13,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I3",
+  "gen": 2,
+  "seconds": 2.9,
+  "summary": {
+   "active_procedure": "pure-rsi/I3/v3",
+   "admitted": 15,
+   "arm": "I3",
+   "at": "2026-11-29T16:42:56Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 4,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4239,
+   "evals_per_solved": 282.6,
+   "false_discoveries": 0,
+   "generation": 2,
+   "library_after": 47,
+   "library_before": 32,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I3/v3",
+   "productivity_per_1000": 3.5386,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 15,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I3",
+  "gen": 3,
+  "seconds": 2.82,
+  "summary": {
+   "active_procedure": "pure-rsi/I3/v3",
+   "admitted": 13,
+   "arm": "I3",
+   "at": "2026-11-29T16:42:58Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 3905,
+   "evals_per_solved": 300.385,
+   "false_discoveries": 0,
+   "generation": 3,
+   "library_after": 60,
+   "library_before": 47,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I3/v3",
+   "productivity_per_1000": 3.3291,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 13,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I3",
+  "gen": 4,
+  "seconds": 3.42,
+  "summary": {
+   "active_procedure": "pure-rsi/I3/v3",
+   "admitted": 11,
+   "arm": "I3",
+   "at": "2026-11-29T16:43:02Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4620,
+   "evals_per_solved": 420.0,
+   "false_discoveries": 0,
+   "generation": 4,
+   "library_after": 71,
+   "library_before": 60,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I3/v3",
+   "productivity_per_1000": 2.381,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I3",
+  "gen": 5,
+  "seconds": 2.82,
+  "summary": {
+   "arm": "I3",
+   "batch": "transfer",
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 2,
+     "tasks": 10
+    }
+   },
+   "evals": 3405,
+   "evals_per_solved": 1702.5,
+   "false_discoveries": 0,
+   "generation": 5,
+   "library": 71,
+   "pilot_evals": 0,
+   "productivity_per_1000": 0.5874,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 2,
+   "tasks": 10
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I4",
+  "gen": 0,
+  "seconds": 2.69,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 19,
+   "arm": "I4",
+   "at": "2026-11-29T16:43:07Z",
+   "budget_per_task": 3000,
+   "by_kind": {
+    "curriculum": {
+     "solved": 19,
+     "tasks": 20
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 24807,
+   "evals_per_solved": 1305.632,
+   "false_discoveries": 12,
+   "generation": 0,
+   "library_after": 19,
+   "library_before": 0,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I4/v4",
+   "productivity_per_1000": 0.7659,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 19,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I4",
+  "gen": 1,
+  "seconds": 2.68,
+  "summary": {
+   "active_procedure": "pure-rsi/I4/v4",
+   "admitted": 13,
+   "arm": "I4",
+   "at": "2026-11-29T16:43:10Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4268,
+   "evals_per_solved": 328.308,
+   "false_discoveries": 0,
+   "generation": 1,
+   "library_after": 32,
+   "library_before": 19,
+   "pilot": {
+    "charged_evals": 108,
+    "mode": "yield",
+    "table": {
+     "prune": {
+      "evals": 28,
+      "solved": 0
+     },
+     "specificity": {
+      "evals": 40,
+      "solved": 0
+     },
+     "yield": {
+      "evals": 40,
+      "solved": 0
+     }
+    }
+   },
+   "pilot_evals": 108,
+   "procedure": "pure-rsi/I4/v4",
+   "productivity_per_1000": 3.0459,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 13,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I4",
+  "gen": 2,
+  "seconds": 2.97,
+  "summary": {
+   "active_procedure": "pure-rsi/I4/v4",
+   "admitted": 15,
+   "arm": "I4",
+   "at": "2026-11-29T16:43:13Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 4,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4359,
+   "evals_per_solved": 290.6,
+   "false_discoveries": 0,
+   "generation": 2,
+   "library_after": 47,
+   "library_before": 32,
+   "pilot": {
+    "charged_evals": 120,
+    "mode": "yield",
+    "table": {
+     "prune": {
+      "evals": 40,
+      "solved": 0
+     },
+     "specificity": {
+      "evals": 40,
+      "solved": 0
+     },
+     "yield": {
+      "evals": 40,
+      "solved": 0
+     }
+    }
+   },
+   "pilot_evals": 120,
+   "procedure": "pure-rsi/I4/v4",
+   "productivity_per_1000": 3.4412,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 15,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I4",
+  "gen": 3,
+  "seconds": 2.78,
+  "summary": {
+   "active_procedure": "pure-rsi/I4/v4",
+   "admitted": 13,
+   "arm": "I4",
+   "at": "2026-11-29T16:43:16Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4025,
+   "evals_per_solved": 309.615,
+   "false_discoveries": 0,
+   "generation": 3,
+   "library_after": 60,
+   "library_before": 47,
+   "pilot": {
+    "charged_evals": 120,
+    "mode": "yield",
+    "table": {
+     "prune": {
+      "evals": 40,
+      "solved": 0
+     },
+     "specificity": {
+      "evals": 40,
+      "solved": 0
+     },
+     "yield": {
+      "evals": 40,
+      "solved": 0
+     }
+    }
+   },
+   "pilot_evals": 120,
+   "procedure": "pure-rsi/I4/v4",
+   "productivity_per_1000": 3.2298,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 13,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I4",
+  "gen": 4,
+  "seconds": 3.46,
+  "summary": {
+   "active_procedure": "pure-rsi/I4/v4",
+   "admitted": 11,
+   "arm": "I4",
+   "at": "2026-11-29T16:43:19Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4740,
+   "evals_per_solved": 430.909,
+   "false_discoveries": 0,
+   "generation": 4,
+   "library_after": 71,
+   "library_before": 60,
+   "pilot": {
+    "charged_evals": 120,
+    "mode": "yield",
+    "table": {
+     "prune": {
+      "evals": 40,
+      "solved": 0
+     },
+     "specificity": {
+      "evals": 40,
+      "solved": 0
+     },
+     "yield": {
+      "evals": 40,
+      "solved": 0
+     }
+    }
+   },
+   "pilot_evals": 120,
+   "procedure": "pure-rsi/I4/v4",
+   "productivity_per_1000": 2.3207,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "I4",
+  "gen": 5,
+  "seconds": 3.1,
+  "summary": {
+   "arm": "I4",
+   "batch": "transfer",
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 2,
+     "tasks": 10
+    }
+   },
+   "evals": 3405,
+   "evals_per_solved": 1702.5,
+   "false_discoveries": 0,
+   "generation": 5,
+   "library": 71,
+   "pilot_evals": 0,
+   "productivity_per_1000": 0.5874,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 2,
+   "tasks": 10
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "RAND",
+  "gen": 0,
+  "seconds": 3.18,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 19,
+   "arm": "RAND",
+   "at": "2026-11-29T16:43:26Z",
+   "budget_per_task": 3000,
+   "by_kind": {
+    "curriculum": {
+     "solved": 19,
+     "tasks": 20
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 24807,
+   "evals_per_solved": 1305.632,
+   "false_discoveries": 12,
+   "generation": 0,
+   "library_after": 19,
+   "library_before": 0,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/RAND/v0",
+   "productivity_per_1000": 0.7659,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 19,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "RAND",
+  "gen": 1,
+  "seconds": 2.62,
+  "summary": {
+   "active_procedure": "pure-rsi/RAND/v0",
+   "admitted": 13,
+   "arm": "RAND",
+   "at": "2026-11-29T16:43:28Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4032,
+   "evals_per_solved": 310.154,
+   "false_discoveries": 1,
+   "generation": 1,
+   "library_after": 32,
+   "library_before": 19,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/RAND/v0",
+   "productivity_per_1000": 3.2242,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 13,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "RAND",
+  "gen": 2,
+  "seconds": 2.77,
+  "summary": {
+   "active_procedure": "pure-rsi/RAND/v0",
+   "admitted": 13,
+   "arm": "RAND",
+   "at": "2026-11-29T16:43:31Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4410,
+   "evals_per_solved": 339.231,
+   "false_discoveries": 0,
+   "generation": 2,
+   "library_after": 45,
+   "library_before": 32,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/RAND/v0",
+   "productivity_per_1000": 2.9478,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 13,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "RAND",
+  "gen": 3,
+  "seconds": 2.83,
+  "summary": {
+   "active_procedure": "pure-rsi/RAND/v0",
+   "admitted": 14,
+   "arm": "RAND",
+   "at": "2026-11-29T16:43:34Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 3,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 3692,
+   "evals_per_solved": 263.714,
+   "false_discoveries": 0,
+   "generation": 3,
+   "library_after": 59,
+   "library_before": 45,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/RAND/v0",
+   "productivity_per_1000": 3.792,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 14,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "RAND",
+  "gen": 4,
+  "seconds": 2.92,
+  "summary": {
+   "active_procedure": "pure-rsi/RAND/v0",
+   "admitted": 14,
+   "arm": "RAND",
+   "at": "2026-11-29T16:43:37Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 3,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4067,
+   "evals_per_solved": 290.5,
+   "false_discoveries": 1,
+   "generation": 4,
+   "library_after": 73,
+   "library_before": 59,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/RAND/v0",
+   "productivity_per_1000": 3.4423,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 14,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "ab9e64e34b6e259113e0c4a190b10310",
+  "arm": "RAND",
+  "gen": 5,
+  "seconds": 2.91,
+  "summary": {
+   "arm": "RAND",
+   "batch": "transfer",
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 2,
+     "tasks": 10
+    }
+   },
+   "evals": 3438,
+   "evals_per_solved": 1719.0,
+   "false_discoveries": 0,
+   "generation": 5,
+   "library": 73,
+   "pilot_evals": 0,
+   "productivity_per_1000": 0.5817,
+   "salt": "ab9e64e34b6e259113e0c4a190b10310",
+   "solved": 2,
+   "tasks": 10
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I0",
+  "gen": 0,
+  "seconds": 3.16,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 18,
+   "arm": "I0",
+   "at": "2026-11-29T16:43:43Z",
+   "budget_per_task": 3000,
+   "by_kind": {
+    "curriculum": {
+     "solved": 18,
+     "tasks": 20
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 17073,
+   "evals_per_solved": 948.5,
+   "false_discoveries": 2,
+   "generation": 0,
+   "library_after": 18,
+   "library_before": 0,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I0/v0",
+   "productivity_per_1000": 1.0543,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 18,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I0",
+  "gen": 1,
+  "seconds": 2.78,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 6,
+   "arm": "I0",
+   "at": "2026-11-29T16:43:46Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 3,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 3,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 6530,
+   "evals_per_solved": 1088.333,
+   "false_discoveries": 2,
+   "generation": 1,
+   "library_after": 24,
+   "library_before": 18,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I0/v0",
+   "productivity_per_1000": 0.9188,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 6,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I0",
+  "gen": 2,
+  "seconds": 2.67,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 8,
+   "arm": "I0",
+   "at": "2026-11-29T16:43:48Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 3,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 5,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 5853,
+   "evals_per_solved": 731.625,
+   "false_discoveries": 0,
+   "generation": 2,
+   "library_after": 32,
+   "library_before": 24,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I0/v0",
+   "productivity_per_1000": 1.3668,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 8,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I0",
+  "gen": 3,
+  "seconds": 2.5,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 3,
+   "arm": "I0",
+   "at": "2026-11-29T16:43:51Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 1,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 2,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 6971,
+   "evals_per_solved": 2323.667,
+   "false_discoveries": 0,
+   "generation": 3,
+   "library_after": 35,
+   "library_before": 32,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I0/v0",
+   "productivity_per_1000": 0.4304,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 3,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I0",
+  "gen": 4,
+  "seconds": 2.87,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 11,
+   "arm": "I0",
+   "at": "2026-11-29T16:43:54Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 5,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 6,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4271,
+   "evals_per_solved": 388.273,
+   "false_discoveries": 1,
+   "generation": 4,
+   "library_after": 46,
+   "library_before": 35,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I0/v0",
+   "productivity_per_1000": 2.5755,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I0",
+  "gen": 5,
+  "seconds": 2.51,
+  "summary": {
+   "arm": "I0",
+   "batch": "transfer",
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 1,
+     "tasks": 10
+    }
+   },
+   "evals": 3696,
+   "evals_per_solved": 3696.0,
+   "false_discoveries": 0,
+   "generation": 5,
+   "library": 46,
+   "pilot_evals": 0,
+   "productivity_per_1000": 0.2706,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 1,
+   "tasks": 10
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I1",
+  "gen": 0,
+  "seconds": 2.6,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 18,
+   "arm": "I1",
+   "at": "2026-11-29T16:43:59Z",
+   "budget_per_task": 3000,
+   "by_kind": {
+    "curriculum": {
+     "solved": 18,
+     "tasks": 20
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 17073,
+   "evals_per_solved": 948.5,
+   "false_discoveries": 2,
+   "generation": 0,
+   "library_after": 18,
+   "library_before": 0,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I1/v1",
+   "productivity_per_1000": 1.0543,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 18,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I1",
+  "gen": 1,
+  "seconds": 2.75,
+  "summary": {
+   "active_procedure": "pure-rsi/I1/v1",
+   "admitted": 14,
+   "arm": "I1",
+   "at": "2026-11-29T16:44:01Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 5,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 9,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 3790,
+   "evals_per_solved": 270.714,
+   "false_discoveries": 1,
+   "generation": 1,
+   "library_after": 32,
+   "library_before": 18,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I1/v1",
+   "productivity_per_1000": 3.6939,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 14,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I1",
+  "gen": 2,
+  "seconds": 3.78,
+  "summary": {
+   "active_procedure": "pure-rsi/I1/v1",
+   "admitted": 11,
+   "arm": "I1",
+   "at": "2026-11-29T16:44:05Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 1,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 10,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4724,
+   "evals_per_solved": 429.455,
+   "false_discoveries": 0,
+   "generation": 2,
+   "library_after": 43,
+   "library_before": 32,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I1/v1",
+   "productivity_per_1000": 2.3285,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I1",
+  "gen": 3,
+  "seconds": 2.98,
+  "summary": {
+   "active_procedure": "pure-rsi/I1/v1",
+   "admitted": 11,
+   "arm": "I1",
+   "at": "2026-11-29T16:44:08Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 1,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 10,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4560,
+   "evals_per_solved": 414.545,
+   "false_discoveries": 0,
+   "generation": 3,
+   "library_after": 54,
+   "library_before": 43,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I1/v1",
+   "productivity_per_1000": 2.4123,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I1",
+  "gen": 4,
+  "seconds": 2.74,
+  "summary": {
+   "active_procedure": "pure-rsi/I1/v1",
+   "admitted": 16,
+   "arm": "I1",
+   "at": "2026-11-29T16:44:11Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 5,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 3876,
+   "evals_per_solved": 242.25,
+   "false_discoveries": 0,
+   "generation": 4,
+   "library_after": 70,
+   "library_before": 54,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I1/v1",
+   "productivity_per_1000": 4.128,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 16,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I1",
+  "gen": 5,
+  "seconds": 2.77,
+  "summary": {
+   "arm": "I1",
+   "batch": "transfer",
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 1,
+     "tasks": 10
+    }
+   },
+   "evals": 3936,
+   "evals_per_solved": 3936.0,
+   "false_discoveries": 10,
+   "generation": 5,
+   "library": 70,
+   "pilot_evals": 0,
+   "productivity_per_1000": 0.2541,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 1,
+   "tasks": 10
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I2",
+  "gen": 0,
+  "seconds": 2.67,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 18,
+   "arm": "I2",
+   "at": "2026-11-29T16:44:16Z",
+   "budget_per_task": 3000,
+   "by_kind": {
+    "curriculum": {
+     "solved": 18,
+     "tasks": 20
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 17073,
+   "evals_per_solved": 948.5,
+   "false_discoveries": 2,
+   "generation": 0,
+   "library_after": 18,
+   "library_before": 0,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I2/v2",
+   "productivity_per_1000": 1.0543,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 18,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I2",
+  "gen": 1,
+  "seconds": 2.6,
+  "summary": {
+   "active_procedure": "pure-rsi/I2/v2",
+   "admitted": 11,
+   "arm": "I2",
+   "at": "2026-11-29T16:44:19Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 9,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4294,
+   "evals_per_solved": 390.364,
+   "false_discoveries": 1,
+   "generation": 1,
+   "library_after": 29,
+   "library_before": 18,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I2/v2",
+   "productivity_per_1000": 2.5617,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I2",
+  "gen": 2,
+  "seconds": 2.76,
+  "summary": {
+   "active_procedure": "pure-rsi/I2/v2",
+   "admitted": 12,
+   "arm": "I2",
+   "at": "2026-11-29T16:44:22Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 1,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4387,
+   "evals_per_solved": 365.583,
+   "false_discoveries": 0,
+   "generation": 2,
+   "library_after": 41,
+   "library_before": 29,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I2/v2",
+   "productivity_per_1000": 2.7354,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 12,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I2",
+  "gen": 3,
+  "seconds": 3.19,
+  "summary": {
+   "active_procedure": "pure-rsi/I2/v2",
+   "admitted": 11,
+   "arm": "I2",
+   "at": "2026-11-29T16:44:25Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 1,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 10,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4505,
+   "evals_per_solved": 409.545,
+   "false_discoveries": 0,
+   "generation": 3,
+   "library_after": 52,
+   "library_before": 41,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I2/v2",
+   "productivity_per_1000": 2.4417,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I2",
+  "gen": 4,
+  "seconds": 2.82,
+  "summary": {
+   "active_procedure": "pure-rsi/I2/v2",
+   "admitted": 16,
+   "arm": "I2",
+   "at": "2026-11-29T16:44:28Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 5,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4004,
+   "evals_per_solved": 250.25,
+   "false_discoveries": 1,
+   "generation": 4,
+   "library_after": 68,
+   "library_before": 52,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I2/v2",
+   "productivity_per_1000": 3.996,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 16,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I2",
+  "gen": 5,
+  "seconds": 2.94,
+  "summary": {
+   "arm": "I2",
+   "batch": "transfer",
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 1,
+     "tasks": 10
+    }
+   },
+   "evals": 3900,
+   "evals_per_solved": 3900.0,
+   "false_discoveries": 13,
+   "generation": 5,
+   "library": 68,
+   "pilot_evals": 0,
+   "productivity_per_1000": 0.2564,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 1,
+   "tasks": 10
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I3",
+  "gen": 0,
+  "seconds": 3.39,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 18,
+   "arm": "I3",
+   "at": "2026-11-29T16:44:34Z",
+   "budget_per_task": 3000,
+   "by_kind": {
+    "curriculum": {
+     "solved": 18,
+     "tasks": 20
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 17073,
+   "evals_per_solved": 948.5,
+   "false_discoveries": 2,
+   "generation": 0,
+   "library_after": 18,
+   "library_before": 0,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I3/v3",
+   "productivity_per_1000": 1.0543,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 18,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I3",
+  "gen": 1,
+  "seconds": 2.88,
+  "summary": {
+   "active_procedure": "pure-rsi/I3/v3",
+   "admitted": 11,
+   "arm": "I3",
+   "at": "2026-11-29T16:44:37Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 9,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4294,
+   "evals_per_solved": 390.364,
+   "false_discoveries": 1,
+   "generation": 1,
+   "library_after": 29,
+   "library_before": 18,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I3/v3",
+   "productivity_per_1000": 2.5617,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I3",
+  "gen": 2,
+  "seconds": 2.74,
+  "summary": {
+   "active_procedure": "pure-rsi/I3/v3",
+   "admitted": 12,
+   "arm": "I3",
+   "at": "2026-11-29T16:44:40Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 1,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4387,
+   "evals_per_solved": 365.583,
+   "false_discoveries": 0,
+   "generation": 2,
+   "library_after": 41,
+   "library_before": 29,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I3/v3",
+   "productivity_per_1000": 2.7354,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 12,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I3",
+  "gen": 3,
+  "seconds": 3.0,
+  "summary": {
+   "active_procedure": "pure-rsi/I3/v3",
+   "admitted": 11,
+   "arm": "I3",
+   "at": "2026-11-29T16:44:43Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 1,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 10,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4505,
+   "evals_per_solved": 409.545,
+   "false_discoveries": 0,
+   "generation": 3,
+   "library_after": 52,
+   "library_before": 41,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I3/v3",
+   "productivity_per_1000": 2.4417,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I3",
+  "gen": 4,
+  "seconds": 3.36,
+  "summary": {
+   "active_procedure": "pure-rsi/I3/v3",
+   "admitted": 16,
+   "arm": "I3",
+   "at": "2026-11-29T16:44:46Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 5,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 3964,
+   "evals_per_solved": 247.75,
+   "false_discoveries": 1,
+   "generation": 4,
+   "library_after": 68,
+   "library_before": 52,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I3/v3",
+   "productivity_per_1000": 4.0363,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 16,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I3",
+  "gen": 5,
+  "seconds": 3.25,
+  "summary": {
+   "arm": "I3",
+   "batch": "transfer",
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 1,
+     "tasks": 10
+    }
+   },
+   "evals": 3920,
+   "evals_per_solved": 3920.0,
+   "false_discoveries": 13,
+   "generation": 5,
+   "library": 68,
+   "pilot_evals": 0,
+   "productivity_per_1000": 0.2551,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 1,
+   "tasks": 10
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I4",
+  "gen": 0,
+  "seconds": 3.09,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 18,
+   "arm": "I4",
+   "at": "2026-11-29T16:44:52Z",
+   "budget_per_task": 3000,
+   "by_kind": {
+    "curriculum": {
+     "solved": 18,
+     "tasks": 20
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 17073,
+   "evals_per_solved": 948.5,
+   "false_discoveries": 2,
+   "generation": 0,
+   "library_after": 18,
+   "library_before": 0,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/I4/v4",
+   "productivity_per_1000": 1.0543,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 18,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I4",
+  "gen": 1,
+  "seconds": 3.25,
+  "summary": {
+   "active_procedure": "pure-rsi/I4/v4",
+   "admitted": 11,
+   "arm": "I4",
+   "at": "2026-11-29T16:44:56Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 9,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4402,
+   "evals_per_solved": 400.182,
+   "false_discoveries": 1,
+   "generation": 1,
+   "library_after": 29,
+   "library_before": 18,
+   "pilot": {
+    "charged_evals": 108,
+    "mode": "yield",
+    "table": {
+     "prune": {
+      "evals": 28,
+      "solved": 0
+     },
+     "specificity": {
+      "evals": 40,
+      "solved": 0
+     },
+     "yield": {
+      "evals": 40,
+      "solved": 0
+     }
+    }
+   },
+   "pilot_evals": 108,
+   "procedure": "pure-rsi/I4/v4",
+   "productivity_per_1000": 2.4989,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I4",
+  "gen": 2,
+  "seconds": 3.01,
+  "summary": {
+   "active_procedure": "pure-rsi/I4/v4",
+   "admitted": 12,
+   "arm": "I4",
+   "at": "2026-11-29T16:44:59Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 1,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4495,
+   "evals_per_solved": 374.583,
+   "false_discoveries": 0,
+   "generation": 2,
+   "library_after": 41,
+   "library_before": 29,
+   "pilot": {
+    "charged_evals": 108,
+    "mode": "yield",
+    "table": {
+     "prune": {
+      "evals": 28,
+      "solved": 0
+     },
+     "specificity": {
+      "evals": 40,
+      "solved": 0
+     },
+     "yield": {
+      "evals": 40,
+      "solved": 0
+     }
+    }
+   },
+   "pilot_evals": 108,
+   "procedure": "pure-rsi/I4/v4",
+   "productivity_per_1000": 2.6696,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 12,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I4",
+  "gen": 3,
+  "seconds": 3.28,
+  "summary": {
+   "active_procedure": "pure-rsi/I4/v4",
+   "admitted": 11,
+   "arm": "I4",
+   "at": "2026-11-29T16:45:02Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 1,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 10,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4621,
+   "evals_per_solved": 420.091,
+   "false_discoveries": 0,
+   "generation": 3,
+   "library_after": 52,
+   "library_before": 41,
+   "pilot": {
+    "charged_evals": 116,
+    "mode": "yield",
+    "table": {
+     "prune": {
+      "evals": 36,
+      "solved": 0
+     },
+     "specificity": {
+      "evals": 40,
+      "solved": 0
+     },
+     "yield": {
+      "evals": 40,
+      "solved": 0
+     }
+    }
+   },
+   "pilot_evals": 116,
+   "procedure": "pure-rsi/I4/v4",
+   "productivity_per_1000": 2.3804,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I4",
+  "gen": 4,
+  "seconds": 4.04,
+  "summary": {
+   "active_procedure": "pure-rsi/I4/v4",
+   "admitted": 16,
+   "arm": "I4",
+   "at": "2026-11-29T16:45:06Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 5,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 11,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4084,
+   "evals_per_solved": 255.25,
+   "false_discoveries": 1,
+   "generation": 4,
+   "library_after": 68,
+   "library_before": 52,
+   "pilot": {
+    "charged_evals": 120,
+    "mode": "yield",
+    "table": {
+     "prune": {
+      "evals": 40,
+      "solved": 0
+     },
+     "specificity": {
+      "evals": 40,
+      "solved": 0
+     },
+     "yield": {
+      "evals": 40,
+      "solved": 0
+     }
+    }
+   },
+   "pilot_evals": 120,
+   "procedure": "pure-rsi/I4/v4",
+   "productivity_per_1000": 3.9177,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 16,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "I4",
+  "gen": 5,
+  "seconds": 3.93,
+  "summary": {
+   "arm": "I4",
+   "batch": "transfer",
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 1,
+     "tasks": 10
+    }
+   },
+   "evals": 3920,
+   "evals_per_solved": 3920.0,
+   "false_discoveries": 13,
+   "generation": 5,
+   "library": 68,
+   "pilot_evals": 0,
+   "productivity_per_1000": 0.2551,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 1,
+   "tasks": 10
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "RAND",
+  "gen": 0,
+  "seconds": 3.57,
+  "summary": {
+   "active_procedure": "pure-rsi/I0/v0",
+   "admitted": 18,
+   "arm": "RAND",
+   "at": "2026-11-29T16:45:13Z",
+   "budget_per_task": 3000,
+   "by_kind": {
+    "curriculum": {
+     "solved": 18,
+     "tasks": 20
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 17073,
+   "evals_per_solved": 948.5,
+   "false_discoveries": 2,
+   "generation": 0,
+   "library_after": 18,
+   "library_before": 0,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/RAND/v0",
+   "productivity_per_1000": 1.0543,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 18,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "RAND",
+  "gen": 1,
+  "seconds": 3.61,
+  "summary": {
+   "active_procedure": "pure-rsi/RAND/v0",
+   "admitted": 12,
+   "arm": "RAND",
+   "at": "2026-11-29T16:45:17Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 3,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 9,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4205,
+   "evals_per_solved": 350.417,
+   "false_discoveries": 1,
+   "generation": 1,
+   "library_after": 30,
+   "library_before": 18,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/RAND/v0",
+   "productivity_per_1000": 2.8537,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 12,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "RAND",
+  "gen": 2,
+  "seconds": 2.87,
+  "summary": {
+   "active_procedure": "pure-rsi/RAND/v0",
+   "admitted": 12,
+   "arm": "RAND",
+   "at": "2026-11-29T16:45:20Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 2,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 10,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4651,
+   "evals_per_solved": 387.583,
+   "false_discoveries": 0,
+   "generation": 2,
+   "library_after": 42,
+   "library_before": 30,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/RAND/v0",
+   "productivity_per_1000": 2.5801,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 12,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "RAND",
+  "gen": 3,
+  "seconds": 2.82,
+  "summary": {
+   "active_procedure": "pure-rsi/RAND/v0",
+   "admitted": 11,
+   "arm": "RAND",
+   "at": "2026-11-29T16:45:23Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 1,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 10,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4640,
+   "evals_per_solved": 421.818,
+   "false_discoveries": 0,
+   "generation": 3,
+   "library_after": 53,
+   "library_before": 42,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/RAND/v0",
+   "productivity_per_1000": 2.3707,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 11,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "RAND",
+  "gen": 4,
+  "seconds": 3.3,
+  "summary": {
+   "active_procedure": "pure-rsi/RAND/v0",
+   "admitted": 16,
+   "arm": "RAND",
+   "at": "2026-11-29T16:45:26Z",
+   "budget_per_task": 400,
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 6,
+     "tasks": 8
+    },
+    "redraw": {
+     "solved": 10,
+     "tasks": 12
+    },
+    "transfer": {
+     "solved": 0,
+     "tasks": 0
+    }
+   },
+   "evals": 4080,
+   "evals_per_solved": 255.0,
+   "false_discoveries": 1,
+   "generation": 4,
+   "library_after": 69,
+   "library_before": 53,
+   "pilot": {
+    "charged_evals": 0,
+    "mode": null,
+    "table": null
+   },
+   "pilot_evals": 0,
+   "procedure": "pure-rsi/RAND/v0",
+   "productivity_per_1000": 3.9216,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 16,
+   "tasks": 20
+  }
+ },
+ {
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "arm": "RAND",
+  "gen": 5,
+  "seconds": 3.0,
+  "summary": {
+   "arm": "RAND",
+   "batch": "transfer",
+   "by_kind": {
+    "curriculum": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "new": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "redraw": {
+     "solved": 0,
+     "tasks": 0
+    },
+    "transfer": {
+     "solved": 3,
+     "tasks": 10
+    }
+   },
+   "evals": 3408,
+   "evals_per_solved": 1136.0,
+   "false_discoveries": 10,
+   "generation": 5,
+   "library": 69,
+   "pilot_evals": 0,
+   "productivity_per_1000": 0.8803,
+   "salt": "7009457c7c27ee24623dadb11df0bb65",
+   "solved": 3,
+   "tasks": 10
+  }
+ }
+]

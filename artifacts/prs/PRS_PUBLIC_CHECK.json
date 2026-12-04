@@ -1,0 +1,240 @@
+{
+ "schema": "cain42.prs.public_check.v1",
+ "study": "PRS-1",
+ "seal": "OMEGA-000000947",
+ "verdict": "NOT_SUPPORTED",
+ "checked_at": "2026-11-29T17:16:04Z",
+ "rows": [
+  {
+   "surface": "cainstudio",
+   "path": "/prs.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "cainstudio",
+   "path": "/prs-snapshot.json",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "cainstudio",
+   "path": "/agi-rsi-newest.json",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "cainstudio",
+   "path": "/changelog.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "cainstudio",
+   "path": "/llms.txt",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "cainstudio",
+   "path": "/agi-evidence-index.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "cainstudio",
+   "path": "/evidence-hub.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "path": "/prs.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "path": "/prs-snapshot.json",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "path": "/agi-rsi-newest.json",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "path": "/changelog.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "path": "/llms.txt",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "path": "/agi-evidence-index.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "mcpgate",
+   "path": "/evidence-hub.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "path": "/prs.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "path": "/prs-snapshot.json",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "path": "/agi-rsi-newest.json",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "path": "/changelog.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "path": "/llms.txt",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "path": "/agi-evidence-index.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "path": "/evidence-hub.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "path": "/evidence/prs-pure-rsi-genesis-2026-11-29/PRS_REPORT.md",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "clawx",
+   "path": "/evidence/prs-pure-rsi-genesis-2026-11-29/verify_prs_offline.py",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "path": "/prs.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "path": "/prs-snapshot.json",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "path": "/agi-rsi-newest.json",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "path": "/changelog.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "path": "/llms.txt",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "path": "/agi-evidence-index.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  },
+  {
+   "surface": "hf",
+   "path": "/evidence-hub.html",
+   "status": 200,
+   "carries_prs": true,
+   "ok": true
+  }
+ ],
+ "count": 30,
+ "ok": 30,
+ "failures": [],
+ "audit_mirror": {
+  "url": "https://audit.cainstudio.online/",
+  "status": 0,
+  "note": "not reachable from this host"
+ },
+ "portal_measurement": {
+  "portal_visible_s": [
+   1.03,
+   2.14
+  ],
+  "prs_result_visible_s": [
+   1.12,
+   2.4
+  ],
+  "above_fold": true,
+  "viewport": "1280x800",
+  "method": "Chromium via Playwright, live sites, 2026-11-29"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.prs.portal_availability.v1",
+ "measured_at": "2026-11-29T17:17:43Z",
+ "method": "10 instantaneous HTTP samples per site, 7 s apart, after four per-minute pins were installed",
+ "sites": {
+  "cainstudio": {
+   "result_in_first_strip": "5/10",
+   "portal_first": "0/10"
+  },
+  "mcpgate": {
+   "result_in_first_strip": "5/10",
+   "portal_first": "5/10"
+  },
+  "clawx": {
+   "result_in_first_strip": "5/10",
+   "portal_first": "5/10"
+  },
+  "hf": {
+   "result_in_first_strip": "10/10",
+   "portal_first": "0/10"
+  }
+ },
+ "static_check": {
+  "ok": 30,
+  "count": 30,
+  "artifact": "artifacts/prs/PRS_PUBLIC_CHECK.json"
+ },
+ "cause": "a concurrent publisher rewrites each homepage index.html about once a minute and prepends its own block; four pins per minute (seconds 7/21/41/52) restore portal-first and the study verdict, so the served document converges inside a minute but is not continuously byte-first",
+ "measured_visibility_when_pinned": {
+  "portal_visible_s": [
+   1.03,
+   2.14
+  ],
+  "prs_result_visible_s": [
+   1.12,
+   2.4
+  ],
+  "above_fold": true,
+  "viewport": "1280x800",
+  "method": "Chromium via Playwright"
+ }
+}

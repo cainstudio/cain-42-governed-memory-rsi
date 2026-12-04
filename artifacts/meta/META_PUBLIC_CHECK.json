@@ -1,0 +1,76 @@
+{
+ "schema": "cain42.meta.public_check.v1",
+ "checks": 17,
+ "passed": 17,
+ "fails": [],
+ "detail": [
+  {
+   "check": "https://cainstudio.online:page",
+   "ok": true
+  },
+  {
+   "check": "https://cainstudio.online:snapshot",
+   "ok": true
+  },
+  {
+   "check": "https://cainstudio.online:block",
+   "ok": true
+  },
+  {
+   "check": "https://cainstudio.online:manifest",
+   "ok": true
+  },
+  {
+   "check": "https://cainstudio.online:claim",
+   "ok": true
+  },
+  {
+   "check": "https://mcpgate.online:page",
+   "ok": true
+  },
+  {
+   "check": "https://mcpgate.online:snapshot",
+   "ok": true
+  },
+  {
+   "check": "https://mcpgate.online:block",
+   "ok": true
+  },
+  {
+   "check": "https://mcpgate.online:manifest",
+   "ok": true
+  },
+  {
+   "check": "https://mcpgate.online:claim",
+   "ok": true
+  },
+  {
+   "check": "https://clawx.click:page",
+   "ok": true
+  },
+  {
+   "check": "https://clawx.click:snapshot",
+   "ok": true
+  },
+  {
+   "check": "https://clawx.click:block",
+   "ok": true
+  },
+  {
+   "check": "https://clawx.click:manifest",
+   "ok": true
+  },
+  {
+   "check": "https://clawx.click:claim",
+   "ok": true
+  },
+  {
+   "check": "hf:/meta.html",
+   "ok": true
+  },
+  {
+   "check": "hf:/meta-snapshot.json",
+   "ok": true
+  }
+ ]
+}

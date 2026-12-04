@@ -1,0 +1,148 @@
+{
+ "schema": "cain42.e457m.public_check.v1",
+ "checks": 28,
+ "passed": 28,
+ "failed": 0,
+ "results": [
+  {
+   "check": "https://cainstudio.online/e457m.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online/e457m-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "SCOPE_CERTIFIED_REPAIR_SUPPORTED 765"
+  },
+  {
+   "check": "https://cainstudio.online homepage block rank<=2",
+   "ok": true,
+   "detail": "rank=0 first=[('e457m', '765'), ('tsm', '764'), ('e458p', '763')]"
+  },
+  {
+   "check": "https://cainstudio.online claim C-E457M",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/e457m.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/e457m-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "SCOPE_CERTIFIED_REPAIR_SUPPORTED 765"
+  },
+  {
+   "check": "https://mcpgate.online homepage block rank<=2",
+   "ok": true,
+   "detail": "rank=0 first=[('e457m', '765'), ('tsm', '764'), ('e458p', '763')]"
+  },
+  {
+   "check": "https://mcpgate.online claim C-E457M",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/e457m.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/e457m-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click snapshot seal/verdict",
+   "ok": true,
+   "detail": "SCOPE_CERTIFIED_REPAIR_SUPPORTED 765"
+  },
+  {
+   "check": "https://clawx.click homepage block rank<=2",
+   "ok": true,
+   "detail": "rank=0 first=[('e457m', '765'), ('tsm', '764'), ('e458p', '763')]"
+  },
+  {
+   "check": "https://clawx.click claim C-E457M",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf/e457m.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf/e457m-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf snapshot seal",
+   "ok": true,
+   "detail": "765"
+  },
+  {
+   "check": "hf homepage block",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

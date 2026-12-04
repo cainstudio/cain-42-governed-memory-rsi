@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.prs.portal_availability.v2",
+ "measured_at": "2026-11-29T17:34:00Z",
+ "definitions": {
+  "portal_first_content": "after following redirects and ignoring leading stylesheet/meta tags, the first element is the portal",
+  "verdict_near_top": "the study's verdict appears in the first 30 KB"
+ },
+ "sites": {
+  "cainstudio": {
+   "portal_first": "11/12",
+   "verdict_near_top": "12/12"
+  },
+  "mcpgate": {
+   "portal_first": "11/12",
+   "verdict_near_top": "12/12"
+  },
+  "clawx": {
+   "portal_first": "11/12",
+   "verdict_near_top": "12/12"
+  },
+  "hf": {
+   "portal_first": "12/12",
+   "verdict_near_top": "12/12"
+  }
+ },
+ "samples": 12,
+ "gap_seconds": 6,
+ "static_surface_check": "artifacts/prs/PRS_PUBLIC_CHECK.json (30/30)",
+ "browser_measurement": {
+  "portal_visible_s": [
+   1.03,
+   2.14
+  ],
+  "verdict_visible_s": [
+   1.12,
+   2.4
+  ],
+  "above_fold": true,
+  "viewport": "1280x800",
+  "engine": "Chromium via Playwright"
+ }
+}

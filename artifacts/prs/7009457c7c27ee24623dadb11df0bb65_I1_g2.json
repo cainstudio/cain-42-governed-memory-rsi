@@ -1,0 +1,632 @@
+{
+ "arm": "I1",
+ "generation": 2,
+ "registry": {
+  "head": {
+   "count": 59,
+   "head": "f368a0206a90d3442229a31538420b5e7bf5ba28f31553a44867ace333a3ee73"
+  },
+  "verify": {
+   "count": 59,
+   "failures": [],
+   "head": "f368a0206a90d3442229a31538420b5e7bf5ba28f31553a44867ace333a3ee73",
+   "ok": true
+  }
+ },
+ "rows": [
+  {
+   "admitted": true,
+   "evals": 244,
+   "false_discoveries": 0,
+   "generator": "scratch",
+   "hidden": "dedup take(2) take(2)",
+   "kind": "redraw",
+   "permit": {
+    "authorized": true,
+    "reason": "JIT_CAPABILITY_CONSUMED",
+    "replay_authorized": false,
+    "replay_reason": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked",
+    "token_id": "jit-2a87a9d63e894c9d"
+   },
+   "program": [
+    [
+     "dedup",
+     0
+    ],
+    [
+     "take",
+     2
+    ],
+    [
+     "take",
+     3
+    ]
+   ],
+   "program_text": "dedup take(2) take(3)",
+   "schema_key": null,
+   "skeleton": [
+    "dedup",
+    "take",
+    "take"
+   ],
+   "solved": true,
+   "task_index": 200
+  },
+  {
+   "admitted": true,
+   "evals": 1,
+   "false_discoveries": 0,
+   "generator": "memo",
+   "hidden": "take(4) take(1) rev",
+   "kind": "redraw",
+   "permit": {
+    "authorized": true,
+    "reason": "JIT_CAPABILITY_CONSUMED",
+    "replay_authorized": false,
+    "replay_reason": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked",
+    "token_id": "jit-8d1a93235cf24de7"
+   },
+   "program": [
+    [
+     "dedup",
+     0
+    ],
+    [
+     "take",
+     1
+    ],
+    [
+     "take",
+     1
+    ]
+   ],
+   "program_text": "dedup take(1) take(1)",
+   "schema_key": "sk:dedup|take|take",
+   "skeleton": [
+    "take",
+    "take",
+    "rev"
+   ],
+   "solved": true,
+   "task_index": 201
+  },
+  {
+   "admitted": true,
+   "evals": 73,
+   "false_discoveries": 0,
+   "generator": "memo",
+   "hidden": "add(1) dedup add(1)",
+   "kind": "redraw",
+   "permit": {
+    "authorized": true,
+    "reason": "JIT_CAPABILITY_CONSUMED",
+    "replay_authorized": false,
+    "replay_reason": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked",
+    "token_id": "jit-ce79640168344004"
+   },
+   "program": [
+    [
+     "add",
+     1
+    ],
+    [
+     "add",
+     1
+    ],
+    [
+     "dedup",
+     0
+    ]
+   ],
+   "program_text": "add(1) add(1) dedup",
+   "schema_key": "sk:add|dedup|add",
+   "skeleton": [
+    "add",
+    "dedup",
+    "add"
+   ],
+   "solved": true,
+   "task_index": 202
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "drop(3) sort filt(2)",
+   "kind": "redraw",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "drop",
+    "sort",
+    "filt"
+   ],
+   "solved": false,
+   "task_index": 203
+  },
+  {
+   "admitted": true,
+   "evals": 91,
+   "false_discoveries": 0,
+   "generator": "memo",
+   "hidden": "filt(0) dedup filt(2)",
+   "kind": "redraw",
+   "permit": {
+    "authorized": true,
+    "reason": "JIT_CAPABILITY_CONSUMED",
+    "replay_authorized": false,
+    "replay_reason": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked",
+    "token_id": "jit-930e08de32f74d93"
+   },
+   "program": [
+    [
+     "dedup",
+     0
+    ],
+    [
+     "filt",
+     2
+    ],
+    [
+     "dedup",
+     0
+    ]
+   ],
+   "program_text": "dedup filt(2) dedup",
+   "schema_key": "sk:filt|dedup|filt",
+   "skeleton": [
+    "filt",
+    "dedup",
+    "filt"
+   ],
+   "solved": true,
+   "task_index": 204
+  },
+  {
+   "admitted": true,
+   "evals": 54,
+   "false_discoveries": 0,
+   "generator": "memo",
+   "hidden": "add(2) dedup sort",
+   "kind": "redraw",
+   "permit": {
+    "authorized": true,
+    "reason": "JIT_CAPABILITY_CONSUMED",
+    "replay_authorized": false,
+    "replay_reason": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked",
+    "token_id": "jit-0be4e2a00bb64354"
+   },
+   "program": [
+    [
+     "add",
+     2
+    ],
+    [
+     "sort",
+     0
+    ],
+    [
+     "dedup",
+     0
+    ]
+   ],
+   "program_text": "add(2) sort dedup",
+   "schema_key": "sk:add|dedup|sort",
+   "skeleton": [
+    "add",
+    "dedup",
+    "sort"
+   ],
+   "solved": true,
+   "task_index": 205
+  },
+  {
+   "admitted": true,
+   "evals": 107,
+   "false_discoveries": 0,
+   "generator": "memo",
+   "hidden": "drop(4) add(4) filt(1)",
+   "kind": "redraw",
+   "permit": {
+    "authorized": true,
+    "reason": "JIT_CAPABILITY_CONSUMED",
+    "replay_authorized": false,
+    "replay_reason": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked",
+    "token_id": "jit-9e80c32d3d4d4f69"
+   },
+   "program": [
+    [
+     "add",
+     1
+    ],
+    [
+     "drop",
+     4
+    ],
+    [
+     "add",
+     3
+    ]
+   ],
+   "program_text": "add(1) drop(4) add(3)",
+   "schema_key": "sk:drop|add|filt",
+   "skeleton": [
+    "drop",
+    "add",
+    "filt"
+   ],
+   "solved": true,
+   "task_index": 206
+  },
+  {
+   "admitted": true,
+   "evals": 124,
+   "false_discoveries": 0,
+   "generator": "memo",
+   "hidden": "drop(1) take(4) dedup",
+   "kind": "redraw",
+   "permit": {
+    "authorized": true,
+    "reason": "JIT_CAPABILITY_CONSUMED",
+    "replay_authorized": false,
+    "replay_reason": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked",
+    "token_id": "jit-a6f6c187cb0949c7"
+   },
+   "program": [
+    [
+     "drop",
+     1
+    ],
+    [
+     "take",
+     4
+    ],
+    [
+     "dedup",
+     0
+    ]
+   ],
+   "program_text": "drop(1) take(4) dedup",
+   "schema_key": "sk:drop|take|dedup",
+   "skeleton": [
+    "drop",
+    "take",
+    "dedup"
+   ],
+   "solved": true,
+   "task_index": 207
+  },
+  {
+   "admitted": true,
+   "evals": 137,
+   "false_discoveries": 0,
+   "generator": "memo",
+   "hidden": "sort dedup filt(0)",
+   "kind": "redraw",
+   "permit": {
+    "authorized": true,
+    "reason": "JIT_CAPABILITY_CONSUMED",
+    "replay_authorized": false,
+    "replay_reason": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked",
+    "token_id": "jit-855f8f43f549491e"
+   },
+   "program": [
+    [
+     "filt",
+     0
+    ],
+    [
+     "dedup",
+     0
+    ],
+    [
+     "sort",
+     0
+    ]
+   ],
+   "program_text": "filt(0) dedup sort",
+   "schema_key": "sk:sort|dedup|filt",
+   "skeleton": [
+    "sort",
+    "dedup",
+    "filt"
+   ],
+   "solved": true,
+   "task_index": 208
+  },
+  {
+   "admitted": true,
+   "evals": 142,
+   "false_discoveries": 0,
+   "generator": "memo",
+   "hidden": "dedup drop(1) filt(1)",
+   "kind": "redraw",
+   "permit": {
+    "authorized": true,
+    "reason": "JIT_CAPABILITY_CONSUMED",
+    "replay_authorized": false,
+    "replay_reason": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked",
+    "token_id": "jit-d8cb0f9bdc7b43ff"
+   },
+   "program": [
+    [
+     "dedup",
+     0
+    ],
+    [
+     "drop",
+     1
+    ],
+    [
+     "filt",
+     1
+    ]
+   ],
+   "program_text": "dedup drop(1) filt(1)",
+   "schema_key": "sk:dedup|drop|filt",
+   "skeleton": [
+    "dedup",
+    "drop",
+    "filt"
+   ],
+   "solved": true,
+   "task_index": 209
+  },
+  {
+   "admitted": true,
+   "evals": 130,
+   "false_discoveries": 0,
+   "generator": "memo",
+   "hidden": "dedup take(4) take(2)",
+   "kind": "redraw",
+   "permit": {
+    "authorized": true,
+    "reason": "JIT_CAPABILITY_CONSUMED",
+    "replay_authorized": false,
+    "replay_reason": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked",
+    "token_id": "jit-31e2ebd9bb0747ca"
+   },
+   "program": [
+    [
+     "dedup",
+     0
+    ],
+    [
+     "take",
+     2
+    ],
+    [
+     "take",
+     2
+    ]
+   ],
+   "program_text": "dedup take(2) take(2)",
+   "schema_key": "sk:dedup|take|take",
+   "skeleton": [
+    "dedup",
+    "take",
+    "take"
+   ],
+   "solved": true,
+   "task_index": 210
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "take(4) take(3) rev",
+   "kind": "redraw",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "take",
+    "take",
+    "rev"
+   ],
+   "solved": false,
+   "task_index": 211
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "add(3) filt(1) filt(3)",
+   "kind": "new",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "add",
+    "filt",
+    "filt"
+   ],
+   "solved": false,
+   "task_index": 212
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "dedup sort sort",
+   "kind": "new",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "dedup",
+    "sort",
+    "sort"
+   ],
+   "solved": false,
+   "task_index": 213
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "sort take(3) dedup",
+   "kind": "new",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "sort",
+    "take",
+    "dedup"
+   ],
+   "solved": false,
+   "task_index": 214
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "filt(1) sort take(2)",
+   "kind": "new",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "filt",
+    "sort",
+    "take"
+   ],
+   "solved": false,
+   "task_index": 215
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "sort drop(2) take(1)",
+   "kind": "new",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "sort",
+    "drop",
+    "take"
+   ],
+   "solved": false,
+   "task_index": 216
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "add(3) rev add(4)",
+   "kind": "new",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "add",
+    "rev",
+    "add"
+   ],
+   "solved": false,
+   "task_index": 217
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "add(4) filt(1) rev",
+   "kind": "new",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "add",
+    "filt",
+    "rev"
+   ],
+   "solved": false,
+   "task_index": 218
+  },
+  {
+   "admitted": true,
+   "evals": 21,
+   "false_discoveries": 0,
+   "generator": "memo",
+   "hidden": "dedup take(1) sort",
+   "kind": "new",
+   "permit": {
+    "authorized": true,
+    "reason": "JIT_CAPABILITY_CONSUMED",
+    "replay_authorized": false,
+    "replay_reason": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked",
+    "token_id": "jit-4d50eff57b0b47c3"
+   },
+   "program": [
+    [
+     "dedup",
+     0
+    ],
+    [
+     "take",
+     1
+    ],
+    [
+     "take",
+     1
+    ]
+   ],
+   "program_text": "dedup take(1) take(1)",
+   "schema_key": "sk:dedup|take|take",
+   "skeleton": [
+    "dedup",
+    "take",
+    "sort"
+   ],
+   "solved": true,
+   "task_index": 219
+  }
+ ],
+ "salt": "7009457c7c27ee24623dadb11df0bb65",
+ "summary": {
+  "active_procedure": "pure-rsi/I1/v1",
+  "admitted": 11,
+  "arm": "I1",
+  "at": "2026-11-29T16:44:05Z",
+  "budget_per_task": 400,
+  "by_kind": {
+   "curriculum": {
+    "solved": 0,
+    "tasks": 0
+   },
+   "new": {
+    "solved": 1,
+    "tasks": 8
+   },
+   "redraw": {
+    "solved": 10,
+    "tasks": 12
+   },
+   "transfer": {
+    "solved": 0,
+    "tasks": 0
+   }
+  },
+  "evals": 4724,
+  "evals_per_solved": 429.455,
+  "false_discoveries": 0,
+  "generation": 2,
+  "library_after": 43,
+  "library_before": 32,
+  "pilot": {
+   "charged_evals": 0,
+   "mode": null,
+   "table": null
+  },
+  "pilot_evals": 0,
+  "procedure": "pure-rsi/I1/v1",
+  "productivity_per_1000": 2.3285,
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "solved": 11,
+  "tasks": 20
+ }
+}

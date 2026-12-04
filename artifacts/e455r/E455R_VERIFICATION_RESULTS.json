@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.e455r.verification.v1",
+ "exit": 0,
+ "output": "PASS prereg hash\nPASS salt commitment\nPASS status\nPASS row count\nPASS row consistency\nPASS salt1 FIXED count\nPASS salt1 RACE count\nPASS salt1 SHARED count\nPASS salt1 INDEPENDENT count\nPASS salt1 UNVERIFIED count\nPASS salt1 VERIFIED count\nPASS salt2 FIXED count\nPASS salt2 RACE count\nPASS salt2 SHARED count\nPASS salt2 INDEPENDENT count\nPASS salt2 UNVERIFIED count\nPASS salt2 VERIFIED count\nPASS parity rows\nPASS parity rates\nPASS H1_racing_beats_fixed\nPASS H2_shared_non_inferior\nPASS H3_unverified_poisoned\nPASS H4_verified_resists\nPASS H5b_parity_replication\nPASS H6_governance\nPASS H5 descriptive\nPASS H7 blocked\nPASS verdict\nPASS memory entries\nPASS memory chain\nPASS no authority\nPASS no model calls\nPASS manifest signature\nPASS manifest hashes\nPASS merkle\nPASS engine withheld\nPASS no unexpected files\n37/37 checks passed",
+ "checks": "37/37 checks passed"
+}

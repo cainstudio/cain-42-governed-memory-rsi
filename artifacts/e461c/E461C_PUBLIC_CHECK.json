@@ -1,0 +1,148 @@
+{
+ "schema": "cain42.e461c.public_check.v1",
+ "checks": 28,
+ "passed": 28,
+ "failed": 0,
+ "results": [
+  {
+   "check": "https://cainstudio.online/e461c.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online/e461c-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "778 COUNTERFACTUAL_CREDIT_SUPPORTED"
+  },
+  {
+   "check": "https://cainstudio.online block rank<=1",
+   "ok": true,
+   "detail": "rank=1 [('osr', '779'), ('e461c', '778'), ('e461m', '777')]"
+  },
+  {
+   "check": "https://cainstudio.online claim C-E461C",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/e461c.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/e461c-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "778 COUNTERFACTUAL_CREDIT_SUPPORTED"
+  },
+  {
+   "check": "https://mcpgate.online block rank<=1",
+   "ok": true,
+   "detail": "rank=1 [('osr', '779'), ('e461c', '778'), ('e461m', '777')]"
+  },
+  {
+   "check": "https://mcpgate.online claim C-E461C",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/e461c.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/e461c-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click snapshot seal/verdict",
+   "ok": true,
+   "detail": "778 COUNTERFACTUAL_CREDIT_SUPPORTED"
+  },
+  {
+   "check": "https://clawx.click block rank<=1",
+   "ok": true,
+   "detail": "rank=1 [('osr', '779'), ('e461c', '778'), ('e461m', '777')]"
+  },
+  {
+   "check": "https://clawx.click claim C-E461C",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf/e461c.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf/e461c-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf snapshot seal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf homepage block",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

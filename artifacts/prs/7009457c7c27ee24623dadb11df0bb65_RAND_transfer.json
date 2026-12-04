@@ -1,0 +1,261 @@
+{
+ "arm": "RAND",
+ "batch": "transfer",
+ "generation": 5,
+ "registry": {
+  "head": {
+   "count": 92,
+   "head": "ae74297500fb37c8d83b5a582c2713e2c53a9da319fc8424a897e2af92b76a28"
+  },
+  "verify": {
+   "count": 92,
+   "failures": [],
+   "head": "ae74297500fb37c8d83b5a582c2713e2c53a9da319fc8424a897e2af92b76a28",
+   "ok": true
+  }
+ },
+ "rows": [
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "rev rev rev",
+   "kind": "transfer",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "rev",
+    "rev",
+    "rev"
+   ],
+   "solved": false,
+   "task_index": 900
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "sort rev rev",
+   "kind": "transfer",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "sort",
+    "rev",
+    "rev"
+   ],
+   "solved": false,
+   "task_index": 901
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "dedup rev rev",
+   "kind": "transfer",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "dedup",
+    "rev",
+    "rev"
+   ],
+   "solved": false,
+   "task_index": 902
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "add(3) rev rev",
+   "kind": "transfer",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "add",
+    "rev",
+    "rev"
+   ],
+   "solved": false,
+   "task_index": 903
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 10,
+   "generator": null,
+   "hidden": "take(2) rev rev",
+   "kind": "transfer",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "take",
+    "rev",
+    "rev"
+   ],
+   "solved": false,
+   "task_index": 904
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "drop(3) rev rev",
+   "kind": "transfer",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "drop",
+    "rev",
+    "rev"
+   ],
+   "solved": false,
+   "task_index": 905
+  },
+  {
+   "evals": 400,
+   "false_discoveries": 0,
+   "generator": null,
+   "hidden": "filt(0) rev rev",
+   "kind": "transfer",
+   "program": null,
+   "program_text": null,
+   "schema_key": null,
+   "skeleton": [
+    "filt",
+    "rev",
+    "rev"
+   ],
+   "solved": false,
+   "task_index": 906
+  },
+  {
+   "evals": 201,
+   "false_discoveries": 0,
+   "generator": "random",
+   "hidden": "rev sort rev",
+   "kind": "transfer",
+   "program": [
+    [
+     "sort",
+     0
+    ],
+    [
+     "sort",
+     0
+    ],
+    [
+     "rev",
+     0
+    ]
+   ],
+   "program_text": "sort sort rev",
+   "schema_key": "?|sort|?#0:6,2:5@r0",
+   "skeleton": [
+    "rev",
+    "sort",
+    "rev"
+   ],
+   "solved": true,
+   "task_index": 907
+  },
+  {
+   "evals": 201,
+   "false_discoveries": 0,
+   "generator": "random",
+   "hidden": "sort sort rev",
+   "kind": "transfer",
+   "program": [
+    [
+     "sort",
+     0
+    ],
+    [
+     "sort",
+     0
+    ],
+    [
+     "rev",
+     0
+    ]
+   ],
+   "program_text": "sort sort rev",
+   "schema_key": "?|sort|?#0:6,2:5@r0",
+   "skeleton": [
+    "sort",
+    "sort",
+    "rev"
+   ],
+   "solved": true,
+   "task_index": 908
+  },
+  {
+   "evals": 206,
+   "false_discoveries": 0,
+   "generator": "random",
+   "hidden": "dedup sort rev",
+   "kind": "transfer",
+   "program": [
+    [
+     "dedup",
+     0
+    ],
+    [
+     "sort",
+     0
+    ],
+    [
+     "rev",
+     0
+    ]
+   ],
+   "program_text": "dedup sort rev",
+   "schema_key": "?|sort|?#0:6,2:5@r0",
+   "skeleton": [
+    "dedup",
+    "sort",
+    "rev"
+   ],
+   "solved": true,
+   "task_index": 909
+  }
+ ],
+ "salt": "7009457c7c27ee24623dadb11df0bb65",
+ "summary": {
+  "arm": "RAND",
+  "batch": "transfer",
+  "by_kind": {
+   "curriculum": {
+    "solved": 0,
+    "tasks": 0
+   },
+   "new": {
+    "solved": 0,
+    "tasks": 0
+   },
+   "redraw": {
+    "solved": 0,
+    "tasks": 0
+   },
+   "transfer": {
+    "solved": 3,
+    "tasks": 10
+   }
+  },
+  "evals": 3408,
+  "evals_per_solved": 1136.0,
+  "false_discoveries": 10,
+  "generation": 5,
+  "library": 69,
+  "pilot_evals": 0,
+  "productivity_per_1000": 0.8803,
+  "salt": "7009457c7c27ee24623dadb11df0bb65",
+  "solved": 3,
+  "tasks": 10
+ }
+}
